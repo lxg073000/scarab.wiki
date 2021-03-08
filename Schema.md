@@ -17,8 +17,9 @@
 * index on session_token, unique: true
 
 ## users
+|column name|data type|details|
 |-----------|---------|-------|
-|ID | Integer | not null, primary key|
+|ID|Integer|not null, primary key|
 Username | String | not null, unique, indexed
 Email | String | not null, unique, indexed
 Password_digest | String | not null
