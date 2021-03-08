@@ -1,4 +1,4 @@
-# Welcome to the scarab wiki!
+# Welcome to the scarab wiki
 
 <ul>
   <li>Home</li>
