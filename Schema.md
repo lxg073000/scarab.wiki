@@ -3,7 +3,7 @@
 ## users
 |column name|data type|details|
 |-----------|---------|-------|
-|id|Integer|           not null, primary key|
+|id|Integer| not null, primary key|
 |username | String | not null, unique, indexed|
 |umail | String | not null, unique, indexed|
 |password_digest | String | not null|
@@ -16,13 +16,13 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-* Has_many: workouts
-* Has_many: followers
-* Has_many: followed_users
-* Has_many: liked_routes
-* Has_many: routes_liked
+* has_many: workouts
+* has_many: followers
+* has_many: followed_users
+* has_many: liked_routes
+* has_many: routes_liked
 
-## Workouts
+## workouts
 |column name|data type|details|
 |-----------|---------|-------|
 |id | Integer | not null, primary key|
@@ -37,12 +37,12 @@
 
 * index on athlete_id, unique: true
 
-* Belongs_to: user
-* Has_one: route
-* Has_many: likes
-* Has_many: followers
+* belongs_to: user
+* has_one: route
+* has_many: likes
+* has_many: followers
 
-## Routes
+## routes
 |column name|data type|details|
 |-----------|---------|-------|
 |primary_key | Integer | not null, primary key|
@@ -57,12 +57,12 @@
 
 * index on workout_id, unique: true
 
-* Belongs_to: Workout
-* Has_many: segments
-* Has_many: likes
-* Has_many: comments
+* belongs_to: Workout
+* has_many: segments
+* has_many: likes
+* has_many: comments
 
-## Segments
+## segments
 |column name|data type|details|
 |-----------|---------|-------|
 |id | Integer | not null, primary key|
@@ -78,26 +78,26 @@
 * index on end_waypoint_id, unique: true
 * index on workout_id, unique: true
 
-* Belongs_to: route
-* Has_one: start_wp
-* Has_one: end_wp
+* belongs_to: route
+* has_one: start_wp
+* has_one: end_wp
 
 
-## Waypoints
+## waypoints
 |column name|data type|details|
 |-----------|---------|-------|
-|ID | Integer | not null, primary key|
-|Latitude | Decimal | not null, :precision=>10, :scale=>6|
-|Longitude | Decimal | not null :precision=>10, :scale=>6|
-|Created_at | Datetime | not null|
-|Updated_at | Datetime | not null|
+|id | Integer | not null, primary key|
+|latitude | Decimal | not null, :precision=>10, :scale=>6|
+|longitude | Decimal | not null :precision=>10, :scale=>6|
+|created_at | Datetime | not null|
+|updated_at | Datetime | not null|
 
-* Belongs_to: segment
+* belongs_to: segment
 
-## Likes
+## likes
 |column name|data type|details|
 |-----------|---------|-------|
-|ID | Integer | not null, primary key|
+|id | Integer | not null, primary key|
 |route_id | Integer | not null, foreign key, indexed|
 |liker_id | Integer | not null, foreign key, indexed|
 |created_at | Datetime | not null|
@@ -106,21 +106,21 @@
 * index on route_id, unique: true
 * index on liker_id, unique: true
 
-* Belongs_to: route
-* Belongs_to: liker
+* belongs_to: route
+* belongs_to: liker
 
 ## Comments
 |column name|data type|details|
 |-----------|---------|-------|
-|Primary_key | Integer | not null, primary key|
-|Route_id | Integer | not null, foreign key, indexed|
-|Commenter_id | Integer | not null, foreign key, indexed|
-|Body | String | not null|
-|Created_at | Datetime | not null|
-|Updated_at | Datetime | not null|
+|primary_key | Integer | not null, primary key|
+|route_id | Integer | not null, foreign key, indexed|
+|commenter_id | Integer | not null, foreign key, indexed|
+|body | String | not null|
+|created_at | Datetime | not null|
+|updated_at | Datetime | not null|
 
-* Belongs_to: route
-* Belongs_to: commenter
+* belongs_to: route
+* belongs_to: commenter
 
 ## Navigate (Joins Route/Segment)
 |column name|data type|details|
