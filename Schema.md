@@ -1,22 +1,6 @@
 # Postgres Database Schema
 
 ## users
-
-|column name|data type|details|
-|-----------|---------|-------|
-|id|integer|not null, primary key|
-|username|string|not null, indexed, unique|
-|email|string|not null, indexed, unique|
-|password_digest|string|not null|
-|session_token|string|not null, indexed, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-
-## users
 |column name|data type|details|
 |-----------|---------|-------|
 |ID|Integer|not null, primary key|
@@ -27,6 +11,10 @@
 |session_token | String | not null, unique, indexed|
 |Created_at | Datetime | not null|
 |Updated_at | Datetime | not null|
+
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
 * Has_many: workouts
 * Has_many: followers
