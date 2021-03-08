@@ -3,14 +3,14 @@
 ## users
 |column name|data type|details|
 |-----------|---------|-------|
-|ID|Integer|not null, primary key|
-|Username | String | not null, unique, indexed|
-|Email | String | not null, unique, indexed|
-|Password_digest | String | not null|
-|Profile_picture | String | |
+|id|Integer|not null, primary key|
+|username | String | not null, unique, indexed|
+|umail | String | not null, unique, indexed|
+|password_digest | String | not null|
+|profile_picture | String | |
 |session_token | String | not null, unique, indexed|
-|Created_at | Datetime | not null|
-|Updated_at | Datetime | not null|
+|created_at | Datetime | not null|
+|updated_at | Datetime | not null|
 
 * index on username, unique: true
 * index on email, unique: true
