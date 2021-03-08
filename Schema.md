@@ -16,9 +16,9 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-Users
-Schema
-ID | Integer | not null, primary key
+## users
+|-----------|---------|-------|
+|ID | Integer | not null, primary key|
 Username | String | not null, unique, indexed
 Email | String | not null, unique, indexed
 Password_digest | String | not null
