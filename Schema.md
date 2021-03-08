@@ -3,7 +3,7 @@
 ## users
 |column name|data type|details|
 |-----------|---------|-------|
-|id|Integer|not null, primary key|
+|id|Integer|           not null, primary key|
 |username | String | not null, unique, indexed|
 |umail | String | not null, unique, indexed|
 |password_digest | String | not null|
@@ -78,9 +78,9 @@
 * index on end_waypoint_id, unique: true
 * index on workout_id, unique: true
 
-*Belongs_to: route
-*Has_one: start_wp
-*Has_one: end_wp
+* Belongs_to: route
+* Has_one: start_wp
+* Has_one: end_wp
 
 
 ## Waypoints
