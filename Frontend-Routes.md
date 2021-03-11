@@ -1,0 +1,31 @@
+* `/`
+  * `SplashImage`
+  * `SignUpItems`
+* `/signup`
+  * `SplashImage`
+  * `EmailModal`
+* `/profile_management`
+  * `NavBar`
+  * `SettingsNavSidebar`
+  * `SettingItem`
+  * `AccountStatus`
+* `/user/:userId`
+  * `NavBar`
+  * `DetailedOverview`
+  * `SummarySidebar`
+  * `StatiticsOverview`
+* `/routes/new`
+  * `NavBar`
+  * `RoutePreferenceSidebar`
+  * `MapUI`
+  * `RouteSummaryFooter`
+* `/user/feed`
+  * `NavBar`
+  * `UserSocialSummary`
+  * `PeriodSummary`
+  * `SocialFeed`
+  * `SegmentHighlights`
+* `/user/:userID/drills`
+  * `NavBar`
+  * `BuggoutFilterForm`
+  * `BuggoutItems`
