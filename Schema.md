@@ -5,7 +5,7 @@
 |-----------|---------|-------|
 |id|Integer| not null, primary key|
 |username | String | not null, unique, indexed|
-|umail | String | not null, unique, indexed|
+|email | String | not null, unique, indexed|
 |password_digest | String | not null|
 |session_token | String | not null, unique, indexed|
 |created_at | Datetime | not null|
@@ -15,10 +15,10 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-* has_many: buggouts
-* has_many: trustees
-* has_many: liked_buggouts
-* has_many: buggouts_liked
+* has_many :buggouts
+* has_many :trustees
+* has_many :liked_buggouts
+* has_many :buggouts_liked
 
 ## supply_route
 |column name|data type|details|
