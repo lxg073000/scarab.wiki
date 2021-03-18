@@ -93,6 +93,7 @@
   },
   errors: {
     login: [],
+    sessionErrors: [],
     commentForm: [],
   },
   session: { currentUserID: 1 },
